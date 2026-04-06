@@ -9,7 +9,7 @@ Simple Python script to scan directories for:
 Edit path inside script:
 
 ```python
-scan("C:/")
+path = /
 ```
 
 Run:
